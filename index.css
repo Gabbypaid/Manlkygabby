@@ -35,15 +35,27 @@ body {
 
 .logo a {
   text-decoration: none;
-  color: #2563EB;
+  color: #F8FAFC;
   font-family: Cambria, Cochin, Georgia, Times, serif;
   font-weight: 900;
 }
 
 .logo i {
   color: #fff;
+  animation: melody infinite 4s;
+  /* animation-name: mellody;
+  animation-duration: 3s;
+  animation-delay: 1s;
+  animation-direction: alternate-reverse; */
 }
 
+@keyframes melody {
+  0% {
+    transform: rotate(360deg);
+  
+  }
+
+}
 
 .menu {
   display: flex;
@@ -317,7 +329,7 @@ body {
   background-color: #020617;
   margin-top: 80px;
   padding: 20px 50px;
-  color: #2563EB ;
+  color: #2563EB;
   text-align: center;
 }
 
@@ -363,8 +375,8 @@ body {
   gap: 50px;
 }
 
-.ggg{
-text-align: center;
+.ggg {
+  text-align: center;
 }
 
 .olu p {
